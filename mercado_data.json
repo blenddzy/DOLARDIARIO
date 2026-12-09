@@ -1,40 +1,40 @@
 {
-    "ultima_actualizacion": "2026-12-08 07:00:44",
+    "ultima_actualizacion": "2026-12-09 05:23:34",
     "activos": {
         "argentina": {
             "YPF": {
-                "precio": 32.55,
-                "variacion_pct": -2.11
+                "precio": 32.56,
+                "variacion_pct": 0.03
             },
             "GGAL": {
-                "precio": 26.7,
-                "variacion_pct": -2.45
+                "precio": 26.79,
+                "variacion_pct": 0.34
             },
             "PAM": {
-                "precio": 60.79,
-                "variacion_pct": -2.14
+                "precio": 60.67,
+                "variacion_pct": -0.2
             },
             "BMA": {
-                "precio": 51.04,
-                "variacion_pct": -1.56
+                "precio": 51.94,
+                "variacion_pct": 1.76
             }
         },
         "global": {
             "SPY": {
-                "precio": 721.14,
-                "variacion_pct": -0.95
+                "precio": 724.36,
+                "variacion_pct": 0.45
             },
             "QQQ": {
-                "precio": 644.16,
-                "variacion_pct": -1.57
+                "precio": 649.73,
+                "variacion_pct": 0.86
             },
             "AAPL": {
-                "precio": 349.46,
-                "variacion_pct": 1.04
+                "precio": 354.05,
+                "variacion_pct": 1.31
             },
             "MSFT": {
-                "precio": 458.57,
-                "variacion_pct": 1.9
+                "precio": 476.88,
+                "variacion_pct": 3.99
             }
         }
     }
