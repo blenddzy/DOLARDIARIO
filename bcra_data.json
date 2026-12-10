@@ -1,43 +1,43 @@
 {
-    "ultima_actualizacion_script": "2026-12-09 05:23:33",
+    "ultima_actualizacion_script": "2026-12-10 09:16:58",
     "reservas": {
-        "valor": 48805.0,
-        "fecha": "2026-12-02"
+        "valor": 49167.0,
+        "fecha": "2026-12-03"
     },
     "intervencion": {
-        "valor": 0.0,
-        "fecha": "2026-12-01"
+        "valor": 38.0,
+        "fecha": "2026-12-02"
     },
     "desglose_variacion": [
         {
             "id": 78,
             "nombre": "Compra de divisas (MULC)",
-            "valor": 0.0,
-            "fecha": "2026-12-01"
+            "valor": 38.0,
+            "fecha": "2026-12-02"
         },
         {
             "id": 79,
             "nombre": "Organismos internacionales",
-            "valor": -70.0175,
-            "fecha": "2026-12-01"
+            "valor": 0.0,
+            "fecha": "2026-12-02"
         },
         {
             "id": 80,
             "nombre": "Sector p\u00fablico",
-            "valor": 54.5761,
-            "fecha": "2026-12-01"
+            "valor": 0.0,
+            "fecha": "2026-12-02"
         },
         {
             "id": 81,
             "nombre": "Efectivo m\u00ednimo",
-            "valor": 2013.1139,
-            "fecha": "2026-12-01"
+            "valor": -566.5618,
+            "fecha": "2026-12-02"
         },
         {
             "id": 82,
             "nombre": "Otras operaciones",
-            "valor": -60.8409,
-            "fecha": "2026-12-01"
+            "valor": -36.611,
+            "fecha": "2026-12-02"
         }
     ]
 }
